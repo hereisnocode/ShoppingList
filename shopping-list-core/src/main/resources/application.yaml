@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: ShoppingList
+
+shopping-list:
+  datasource:
+    primary:
+      url: jdbc:mysql://localhost:5432/primary_db
+      username: user
+      password: pass
+      hikari:
+        maximum-pool-size: 25
+        minimum-idle: 5
+        connection-timeout: 30000
+        idle-timeout: 600000
+        max-lifetime: 1800000
